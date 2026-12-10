@@ -1,0 +1,26 @@
+# Environment variables and secrets
+**/.env
+**/.env.*
+**/.env-*
+!**/.env.example
+
+# Airflow runtime
+airflow/logs/
+airflow/config/airflow.cfg
+airflow/**/__pycache__/
+airflow/airflow.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Superset temporary files
+superset/docker/pythonpath_dev/__pycache__/
+
+# Generated files
+*.log
+.DS_Store
+Thumbs.db
